@@ -22,12 +22,11 @@ Fresh out of Rutgers with an M.S. in Information Technology & Analytics (AI Conc
 ### Small experiments
 
 <p align="center">
-  <a href="https://github.com/Shashankdotio/cool-id-cards"><img src="assets/profile/mini-id-cards.svg" width="157" alt="Cool ID Cards: fan-made ID cards with your photo."></a>
-  <a href="https://github.com/Shashankdotio/Job-Tally"><img src="assets/profile/mini-job-tally.svg" width="157" alt="Job Tally: a Mac menu bar counter for job applications."></a>
-  <a href="https://github.com/Shashankdotio/FitRepTracker"><img src="assets/profile/mini-fitrep.svg" width="157" alt="FitRep Tracker: counts bicep curls through a webcam."></a>
-  <a href="https://github.com/Shashankdotio/VeriNews--Hindi-fake-news-detector"><img src="assets/profile/mini-verinews.svg" width="157" alt="VeriNews: spots fake news in Hindi."></a>
-  <a href="https://github.com/Shashankdotio/ai-job-market-intelligence"><img src="assets/profile/mini-job-market.svg" width="157" alt="AI Job Market: tracks the skills AI job posts ask for."></a>
-  <br><sub>Cool ID Cards is live: <a href="https://cool-id-cards.vercel.app">make your own</a>.</sub>
+  <a href="https://cool-id-cards.vercel.app"><img src="assets/profile/mini-id-cards.svg" width="157" alt="Cool ID Cards: fan-made ID cards with your photo. Make your own."></a>
+  <a href="https://github.com/Shashankdotio/Job-Tally"><img src="assets/profile/mini-job-tally.svg" width="157" alt="Job Tally: a Mac menu bar counter for job applications. View code."></a>
+  <a href="https://github.com/Shashankdotio/FitRepTracker"><img src="assets/profile/mini-fitrep.svg" width="157" alt="FitRep Tracker: counts bicep curls through a webcam. View code."></a>
+  <a href="https://github.com/Shashankdotio/VeriNews--Hindi-fake-news-detector"><img src="assets/profile/mini-verinews.svg" width="157" alt="VeriNews: spots fake news in Hindi. View code."></a>
+  <a href="https://github.com/Shashankdotio/ai-job-market-intelligence"><img src="assets/profile/mini-job-market.svg" width="157" alt="AI Job Market: tracks the skills AI job posts ask for. View code."></a>
 </p>
 
 ### What I work with
@@ -45,5 +44,6 @@ Fresh out of Rutgers with an M.S. in Information Technology & Analytics (AI Conc
 
 <a href="https://linkedin.com/in/shashankkamble97"><img src="assets/profile/link-linkedin.svg" height="40" alt="LinkedIn"></a>
 <a href="https://shashank-kamble.vercel.app"><img src="assets/profile/link-portfolio.svg" height="40" alt="Portfolio"></a>
+<a href="https://www.instagram.com/shashaaannk/"><img src="assets/profile/link-instagram.svg" height="40" alt="Instagram"></a>
 
 If something I built saves you an afternoon, it did its job.

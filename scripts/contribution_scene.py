@@ -35,8 +35,8 @@ MAX_AGE = 7           # days before a quiet calendar is redrawn anyway
 REST = 7              # seconds the mascot sits down at each end
 
 COLOURS = dict(sky="#24D1FC", cloud="#F8F8FB", cloud2="#DAE4F8", hill="#55434D", hilltop="#838284",
-               soil="#F8F8FB", label="#55434D",
-               levels=["#E4E2EC", "#A5E8FB", "#4CCBEE", "#1690BA", "#0A5372"])
+               soil="#1F1B2E", label="#CFC9E0",
+               levels=["#352F49", "#1F6785", "#1B97C0", "#24D1FC", "#C4F4FF"])
 
 # The mascot: a cat with sunglasses and headphones, drawn one character per pixel.
 SPRITE = dict(o="#32242C", f="#EDB08F", l="#FBE3D3", k="#C07E62", r="#D98C8C",
