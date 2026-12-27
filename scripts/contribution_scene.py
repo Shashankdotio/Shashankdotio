@@ -8,8 +8,8 @@ Usage:
     GITHUB_TOKEN=... python scripts/contribution_scene.py <login> [--force]
     python scripts/contribution_scene.py --input calendar.json
 
-Standard library only. Writes assets/profile/contributions-{light,dark}.svg.
-With a login, the files are left alone unless there is new activity or the
+Standard library only. Writes assets/profile/contributions.svg.
+With a login, the file is left alone unless there is new activity or the
 drawing is a week old. --force redraws regardless.
 """
 
@@ -23,6 +23,7 @@ import urllib.request
 
 OUT = pathlib.Path(__file__).resolve().parent.parent / "assets" / "profile"
 
+FILE = "contributions.svg"
 W, H = 880, 292
 PITCH, CELL = 15, 12
 LEFT = (W - 53 * PITCH + (PITCH - CELL)) / 2
@@ -33,61 +34,65 @@ STEP_TIME = 0.42      # seconds the mascot spends on one week
 MAX_AGE = 7           # days before a quiet calendar is redrawn anyway
 REST = 7              # seconds the mascot sits down at each end
 
-THEMES = {
-    "light": dict(sky="#24D1FC", cloud="#F8F8FB", cloud2="#DAE4F8", hill="#55434D", hilltop="#838284",
-                  soil="#F8F8FB", line="#32242C", label="#55434D",
-                  levels=["#E4E2EC", "#A5E8FB", "#4CCBEE", "#1690BA", "#0A5372"], star=None),
-    "dark": dict(sky="#2A2540", cloud="#4A4566", cloud2="#3B3655", hill="#6B5A68", hilltop="#A39CA8",
-                 soil="#1E181F", line="#120D12", label="#B9AEB9",
-                 levels=["#332A35", "#1E5468", "#1C86A8", "#24D1FC", "#C4F4FF"], star="#F8F8FB"),
-}
+COLOURS = dict(sky="#24D1FC", cloud="#F8F8FB", cloud2="#DAE4F8", hill="#55434D", hilltop="#838284",
+               soil="#F8F8FB", label="#55434D",
+               levels=["#E4E2EC", "#A5E8FB", "#4CCBEE", "#1690BA", "#0A5372"])
 
-SPRITE = dict(o="#1F141B", h="#45425C", H="#838284", s="#D6A798", l="#EBBFAE", a="#A8756B",
-              g="#32242C", m="#6E4348", w="#F8F8FB", d="#CFCFE6", p="#7A4650")
+# The mascot: a cat with sunglasses and headphones, drawn one character per pixel.
+SPRITE = dict(o="#32242C", f="#EDB08F", l="#FBE3D3", k="#C07E62", r="#D98C8C",
+              g="#1F141B", w="#8FE6FB", c="#C24F5C", n="#FFFFFF")
 HEAD = [
-    "...ooooooo.....",
-    ".oohHhhhHhoo...",
-    "ohhHhhHhhhhho..",
-    "ohHhhhhhHhhho..",
-    "ohhhhhhhhhhho..",
-    "ohhlllllllhho..",
-    "ohgggggggggho..",
-    "ohgaaagaaagho..",
-    "oosslsaslssoo..",
-    ".ossmmmmmsso...",
-    ".ossawwwasso...",
-    "..oosssssoo....",
+    "...o..ccccc..o...",
+    "..ofoc.....cofo..",
+    "..ofrooooooorfo..",
+    "..offffkfkffffo..",
+    ".cofffffffffffoc.",
+    "ccoggwggggwgggocc",
+    "ccogwgggfgwgggocc",
+    "ccofgggfffgggfocc",
+    ".cofffllrllfffoc.",
+    "..offlklklklffo..",
+    "...ofllklkllfo...",
+    "....ooooooooo....",
 ]
-STRIDE = HEAD + [
-    "..owwwwwwwo....",
-    ".oswwwwwdwso...",
-    "..owwwwwddo....",
-    "...opppppo.....",
-    "..opppopppo....",
-    "..oooo.oooo....",
+BODY = [
+    "..ooooooooo..",
+    ".offkffkffffo",
+    "offfkffkffffo",
+    "offfffffffffo",
+    "offflllllfffo",
 ]
-PASS = HEAD + [
-    "..owwwwwwwo....",
-    "..owwswwdwo....",
-    "..owwwwwddo....",
-    "...opppppo.....",
-    "...oppoppo.....",
-    "...oooooo......",
+LEGS_WIDE = ["ofloooooofloo", "olo......olo.", "ooo......ooo."]
+LEGS_CLOSE = [".oflooooflo..", "..olo..olo...", "..ooo..ooo..."]
+TAIL_UP = [".oo..", "ofo..", "ofo..", "ofo..", ".ofo.", "..ofo"]
+TAIL_BACK = ["oo...", "ofo..", ".ofo.", ".ofo.", ".offo", "..ooo"]
+CHEST = [
+    "..offlllffo..",
+    "..offlllffo..",
+    ".oflolllolfo.",
+    ".ooooooooooo.",
 ]
-SIT = HEAD + [
-    "..owwwwwwwo....",
-    ".oswwwwwdwso...",
-    ".oopppppppoo...",
-    ".oppoooooppo...",
-    ".ooo.....ooo...",
-]
-WAVE = list(SIT)
-WAVE[9] = ".ossmmmmmsso.os"
-WAVE[10] = ".ossawwwassoows"
-WAVE[11] = "..oosssssooowwo"
-WAVE[12] = "..owwwwwwwwwwo."
-WAVE[13] = ".oswwwwwdwooo.."
-FEET = 6.5 * PX       # horizontal middle of the sprite
+CURL = ["..oo", ".ofo", "ofo.", "oo.."]
+CURL_OUT = ["....", ".ooo", "offo", "ooo."]
+NOTE = ["..nnn", "..n.n", "..n.n", "nnn..", "nnn.."]
+
+
+def layer(width, height, *parts):
+    """Stack small drawings on one canvas, later ones on top."""
+    grid = [["."] * width for _ in range(height)]
+    for rows, x, y in parts:
+        for j, row in enumerate(rows):
+            for i, ch in enumerate(row):
+                if ch != ".":
+                    grid[y + j][x + i] = ch
+    return ["".join(row) for row in grid]
+
+
+STRIDE = layer(25, 18, (TAIL_UP, 0, 4), (BODY, 2, 10), (LEGS_WIDE, 2, 15), (HEAD, 8, 1))
+PASS = layer(25, 18, (TAIL_BACK, 0, 5), (BODY, 2, 10), (LEGS_CLOSE, 2, 15), (HEAD, 8, 0))
+SIT = layer(25, 16, (CURL, 17, 11), (CHEST, 6, 12), (HEAD, 4, 0))
+NOD = layer(25, 16, (CURL_OUT, 17, 12), (CHEST, 6, 12), (HEAD, 4, 1), (NOTE, 20, 0))
+FEET = 12.5 * PX      # horizontal middle of the sprite
 
 CLOUDS = [
     ["......####......", "...########.....", ".############...", "##############.#", "..############.."],
@@ -128,16 +133,11 @@ def active(days):
 
 def up_to_date(cal, today):
     """True when the saved drawing already shows everything worth showing."""
-    found = []
-    for theme in THEMES:
-        path = OUT / f"contributions-{theme}.svg"
-        match = path.exists() and re.search(r'data-through="([^"]*)" data-active="([^"]*)"', path.read_text(encoding="utf-8"))
-        if not match:
-            return False
-        found.append(match.groups())
-    if len(set(found)) != 1:
+    path = OUT / FILE
+    match = path.exists() and re.search(r'data-through="([^"]*)" data-active="([^"]*)"', path.read_text(encoding="utf-8"))
+    if not match:
         return False
-    through, packed = found[0]
+    through, packed = match.groups()
     if (today - dt.date.fromisoformat(through)).days >= MAX_AGE:
         return False
     start = min(d["date"] for d in cal["days"])
@@ -179,7 +179,7 @@ def pixel_text(text, x, y, px, fill):
 def walk(tops):
     """Keyframes for the mascot: there and back again, with a rest at each end."""
     last = len(tops) - 1
-    # The mascot is about three weeks wide, so it stands on the tallest of them.
+    # The mascot is a few weeks wide, so it stands on the tallest one under it.
     stand = [min(tops[max(0, i - 1):i + 2]) for i in range(last + 1)]
     lo, hi = 1, last - 1
 
@@ -218,8 +218,8 @@ def walk(tops):
     return total, frames, at(hi), (a, b, c)
 
 
-def scene(cal, theme):
-    t = THEMES[theme]
+def scene(cal):
+    t = COLOURS
     days = cal["days"]
     first = dt.date.fromisoformat(days[0]["date"])
     first -= dt.timedelta(days=(first.weekday() + 1) % 7)       # weeks start on Sunday
@@ -235,7 +235,7 @@ def scene(cal, theme):
 
     o = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" aria-labelledby="t" '
          f'data-through="{days[-1]["date"]}" data-active="{" ".join(f"{k}:{v}" for k, v in sorted(active(days).items()))}">']
-    label = "GitHub contributions over the last year, drawn as a row of hills with a small pixel character walking on top"
+    label = "GitHub contributions over the last year, drawn as a row of hills with a pixel cat in sunglasses and headphones walking on top"
     if cal.get("total"):
         label += f". {cal['total']} contributions in total"
     o.append(f'<title id="t">{label}</title>')
@@ -258,9 +258,6 @@ def scene(cal, theme):
 </style>""")
     o.append(f'<clipPath id="r"><rect width="{W}" height="{H}" rx="10"/></clipPath><g clip-path="url(#r)">')
     o.append(f'<path fill="{t["sky"]}" d="M0 0h{W}v{GROUND}H0z"/>')
-    if t["star"]:
-        spots = [(60, 30), (150, 62), (262, 22), (330, 70), (455, 34), (520, 58), (610, 20), (790, 26), (842, 66)]
-        o.append(f'<path fill="{t["star"]}" opacity=".7" d="' + "".join(f"M{x} {y}h3v3h-3z" for x, y in spots) + '"/>')
     for i, (x, y, k, px) in enumerate([(96, 26, 0, 5), (398, 18, 1, 4), (640, 40, 0, 4)]):
         under = pixels(CLOUDS[k], {"#": t["cloud2"]}, px)
         top = pixels(CLOUDS[k][:-1], {"#": t["cloud"]}, px)
@@ -295,7 +292,7 @@ def scene(cal, theme):
     def frame(rows, cls):
         return f'<g class="{cls}" transform="translate({n(-FEET)} {-len(rows)*PX})">{pixels(rows, SPRITE, PX)}</g>'
     o.append('<g class="m"><g class="f">'
-             f'<g class="sit">{frame(SIT, "w1")}{frame(WAVE, "w2")}</g>'
+             f'<g class="sit">{frame(SIT, "w1")}{frame(NOD, "w2")}</g>'
              f'<g class="go">{frame(STRIDE, "s1")}{frame(PASS, "s2")}</g>'
              '</g></g></g></svg>')
     return "".join(o)
@@ -314,8 +311,7 @@ def main():
     else:
         sys.exit(__doc__)
     OUT.mkdir(parents=True, exist_ok=True)
-    for theme in THEMES:
-        (OUT / f"contributions-{theme}.svg").write_text(scene(cal, theme), encoding="utf-8")
+    (OUT / FILE).write_text(scene(cal), encoding="utf-8")
 
 
 if __name__ == "__main__":

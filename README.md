@@ -1,74 +1,49 @@
 <p>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/profile/hello-dark.svg">
-  <img src="assets/profile/hello-light.svg" width="100%" alt="A pixel sky with a greeting that changes language: Hello, Hola, Bonjour, नमस्ते, Ciao, こんにちは, مرحباً. I'm Shashank.">
-</picture>
+  <img src="assets/profile/hello.svg" width="100%" alt="A pixel sky with a greeting that changes language: Hello, Hola, Bonjour, नमस्ते, Ciao, こんにちは, مرحباً. I'm Shashank.">
 </p>
 
-I build data tools and AI projects, and I like answers that can be checked. Right now I'm a research assistant in the Rutgers Department of Statistics, and I work on staffing analytics for a salon business.
+Fresh out of Rutgers with an M.S. in Information Technology & Analytics (AI Concentration), and ready for the next adventure. I turn odd ideas, messy data and a bit of AI into things people can actually use.
 
 <p>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/profile/contributions-dark.svg">
-  <img src="assets/profile/contributions-light.svg" width="100%" alt="My GitHub contributions over the last year. Busy weeks form taller hills, and a small pixel version of me walks across them.">
-</picture>
-<br><sub>That's me up there. The busier the week, the higher I have to climb.</sub>
+  <img src="assets/profile/contributions.svg" width="100%" alt="My GitHub contributions over the last year. Busy weeks form taller hills, and a pixel cat in sunglasses and headphones walks across them.">
+  <br><sub>My cat patrols the commits. The busier the week, the higher the climb.</sub>
 </p>
 
-### The path so far
+### Featured projects
 
-<p>
-<picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/profile/journey-narrow-dark.svg">
-  <source media="(max-width: 600px)" srcset="assets/profile/journey-narrow-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/profile/journey-dark.svg">
-  <img src="assets/profile/journey-light.svg" width="100%" alt="2023: All India Radio, research and programming intern. 2025: St. Francis Institute of Technology, Mumbai, B.E. Computer Engineering with Honors in Cyber Security. 2026: Rutgers Business School, M.S. Information Technology and Analytics, AI Concentration. 2026: Moxie Salon and Beauty Bar, supply chain and workforce analytics. 2026: Rutgers Department of Statistics, research assistant.">
-</picture>
+<p align="center">
+  <a href="https://github.com/Shashankdotio/two-answers"><img src="assets/profile/card-two-answers.svg" width="400" alt="TwoAnswers: works out the answer to a SQL query a second way and shows where the two differ. Python, FastAPI, DuckDB, Next.js. View code."></a>
+  <a href="https://two-answers.vercel.app"><img src="assets/profile/card-two-answers-demo.svg" width="400" alt="TwoAnswers live demo: your query says 440, it should be 200."></a>
+  <a href="https://github.com/Shashankdotio/FactCheckr"><img src="assets/profile/card-fact-checkr.svg" width="265" alt="FactCheckr: paste in a news article and four models each vote on whether it is fake. Python, Scikit-learn, Streamlit. View code."></a>
+  <a href="https://github.com/Shashankdotio/Wrist-Wise"><img src="assets/profile/card-wrist-wise.svg" width="265" alt="Wrist-Wise: turns an Apple Health export into trends, a recovery score and a call to train or rest. Flask, PostgreSQL, Docker. View code."></a>
+  <a href="https://github.com/Shashankdotio/llm-therapist-evaluation-"><img src="assets/profile/card-llm-therapist.svg" width="265" alt="LLM Therapist Evaluation: team research on how five language models handle therapy conversations. Python, Hugging Face, SBERT. View code."></a>
 </p>
 
-### Selected projects
+### Small experiments
 
-<table>
-  <tr>
-    <td valign="top"><img src="assets/profile/project-two-answers.svg" width="48" height="48" alt=""><br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td>
-    <td width="100%">
-      <b>TwoAnswers</b><br>
-      Checks whether a SQL query's result follows the business rule you meant.<br>
-      <sub>Python, DuckDB, Next.js</sub><br>
-      <a href="https://github.com/Shashankdotio/two-answers">Code</a> · <a href="https://two-answers.vercel.app">Live demo</a>
-    </td>
-  </tr>
-  <tr>
-    <td valign="top"><img src="assets/profile/project-package-radar.svg" width="48" height="48" alt=""><br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td>
-    <td width="100%">
-      <b>Package Health Radar</b><br>
-      Spots Python packages that are losing maintenance, with evidence for each signal.<br>
-      <sub>Python, FastAPI, React, SQLite</sub><br>
-      I'm a contributor · <a href="https://github.com/ssaumz/package-health-radar">Code, in ssaumz's repo</a>
-    </td>
-  </tr>
-  <tr>
-    <td valign="top"><img src="assets/profile/project-bird.svg" width="48" height="48" alt=""><br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td>
-    <td width="100%">
-      <b>Bird Field Metabolic Rate</b><br>
-      Ongoing research with the Rutgers Department of Statistics. No public repository.
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://github.com/Shashankdotio/cool-id-cards"><img src="assets/profile/mini-id-cards.svg" width="157" alt="Cool ID Cards: fan-made ID cards with your photo."></a>
+  <a href="https://github.com/Shashankdotio/Job-Tally"><img src="assets/profile/mini-job-tally.svg" width="157" alt="Job Tally: a Mac menu bar counter for job applications."></a>
+  <a href="https://github.com/Shashankdotio/FitRepTracker"><img src="assets/profile/mini-fitrep.svg" width="157" alt="FitRep Tracker: counts bicep curls through a webcam."></a>
+  <a href="https://github.com/Shashankdotio/VeriNews--Hindi-fake-news-detector"><img src="assets/profile/mini-verinews.svg" width="157" alt="VeriNews: spots fake news in Hindi."></a>
+  <a href="https://github.com/Shashankdotio/ai-job-market-intelligence"><img src="assets/profile/mini-job-market.svg" width="157" alt="AI Job Market: tracks the skills AI job posts ask for."></a>
+  <br><sub>Cool ID Cards is live: <a href="https://cool-id-cards.vercel.app">make your own</a>.</sub>
+</p>
 
 ### What I work with
 
-<b>Languages:</b> Python, JavaScript, SQL, Java, R, C<br>
-<b>AI and ML:</b> Scikit-learn, Hugging Face, LangGraph, RAG, FAISS<br>
-<b>Backend:</b> FastAPI, Flask, Node.js, REST APIs<br>
-<b>Data:</b> Pandas, NumPy, PostgreSQL, MySQL<br>
-<b>Tools and cloud:</b> Docker, Git, GitHub, AWS<br>
-<b>Visualization:</b> Tableau, Power BI
+<p align="center">
+  <img src="assets/profile/stack-languages.svg" width="400" alt="Languages: Python, JavaScript, SQL, Java, R, C">
+  <img src="assets/profile/stack-ai.svg" width="400" alt="AI and machine learning: Scikit-learn, Hugging Face, LangGraph, RAG, FAISS">
+  <img src="assets/profile/stack-backend.svg" width="400" alt="Backend and frameworks: FastAPI, Flask, Node.js, React, Next.js">
+  <img src="assets/profile/stack-data.svg" width="400" alt="Data and databases: Pandas, NumPy, PostgreSQL, MySQL, SQLite">
+  <img src="assets/profile/stack-tools.svg" width="400" alt="Tools and cloud: Docker, Git, GitHub, AWS">
+  <img src="assets/profile/stack-viz.svg" width="400" alt="Visualization: Tableau, Power BI">
+</p>
 
 ### Say hi
 
 <a href="https://linkedin.com/in/shashankkamble97"><img src="assets/profile/link-linkedin.svg" height="40" alt="LinkedIn"></a>
 <a href="https://shashank-kamble.vercel.app"><img src="assets/profile/link-portfolio.svg" height="40" alt="Portfolio"></a>
-<a href="https://github.com/Shashankdotio"><img src="assets/profile/link-github.svg" height="40" alt="GitHub"></a>
 
 If something I built saves you an afternoon, it did its job.

@@ -18,7 +18,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     permissions:
-      contents: write # only to save the two SVG files
+      contents: write # only to save the one SVG file
     steps:
       - uses: actions/checkout@v4
 
@@ -31,7 +31,7 @@ jobs:
 
       - name: Commit if the drawing changed
         run: |
-          git add assets/profile/contributions-light.svg assets/profile/contributions-dark.svg
+          git add assets/profile/contributions.svg
           if git diff --cached --quiet; then
             echo "Nothing changed, no commit."
             exit 0
