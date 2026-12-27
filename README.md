@@ -1,5 +1,5 @@
 <p>
-  <img src="assets/profile/hello.svg" width="100%" alt="A pixel sky with a greeting that changes language: Hello, Hola, Bonjour, नमस्ते, Ciao, こんにちは, مرحباً. I'm Shashank.">
+  <img src="assets/profile/hello.svg" width="100%" alt="A pixel sky with a greeting that changes language: Hello, नमस्ते, Bonjour, こんにちは, Hola, 안녕하세요, Ciao, مرحباً. I'm Shashank.">
 </p>
 
 Fresh out of Rutgers with an M.S. in Information Technology & Analytics (AI Concentration), and ready for the next adventure. I turn odd ideas, messy data and a bit of AI into things people can actually use.
