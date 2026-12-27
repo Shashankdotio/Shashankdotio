@@ -1,0 +1,42 @@
+name: Update contribution scene
+
+# Checks once a day. Commits only when there is new activity, or when the
+# drawing is a week old. There is no push trigger, so its own commits can
+# never start another run.
+on:
+  schedule:
+    - cron: "20 4 * * *"
+  workflow_dispatch: # a manual run always redraws
+
+permissions: {}
+
+concurrency:
+  group: contribution-scene
+
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write # only to save the two SVG files
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Draw the scene
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          LOGIN: ${{ github.repository_owner }}
+          FORCE: ${{ github.event_name == 'workflow_dispatch' && '--force' || '' }}
+        run: python3 scripts/contribution_scene.py "$LOGIN" $FORCE
+
+      - name: Commit if the drawing changed
+        run: |
+          git add assets/profile/contributions-light.svg assets/profile/contributions-dark.svg
+          if git diff --cached --quiet; then
+            echo "Nothing changed, no commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update contribution scene"
+          git push

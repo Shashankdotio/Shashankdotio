@@ -1,87 +1,74 @@
-<!-- dynamic typing effect -->
-<div align="center">
-  
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&width=300&lines=नमस्ते!;Hello!;Hola!;こんにちは!;Bonjour!;안녕하세요!;Ciao!&center=true&size=30)](https://git.io/typing-svg)
-
-<img width="200%" src="https://github.com/Shashankdotio/Shashankdotio/blob/main/assets/line.gif" />
-
-<h2 align="center">
-  ~ I'm <strong>Shashank</strong> 🙋🏻‍♂️ ~
-</h2>
-
-<h3 align="center"> <code>✨ Powered by curiosity, coffee, and timely "GPT, how do I..."</code> </h3>
-
-<p align="center">
-   Currently pursuing my Master's Degree at 
-  <a href="https://www.rutgers.edu/" target="_blank">
-    <img src="assets/rutgers.png" width="65" alt="Rutgers University Logo" style="vertical-align: middle;" />
-  </a>
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile/hello-dark.svg">
+  <img src="assets/profile/hello-light.svg" width="100%" alt="A pixel sky with a greeting that changes language: Hello, Hola, Bonjour, नमस्ते, Ciao, こんにちは, مرحباً. I'm Shashank.">
+</picture>
 </p>
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Shashankdotio/Shashankdotio/main/assets/dinosaur.gif" width="550" alt="Dino Coding GIF" />
+I build data tools and AI projects, and I like answers that can be checked. Right now I'm a research assistant in the Rutgers Department of Statistics, and I work on staffing analytics for a salon business.
+
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile/contributions-dark.svg">
+  <img src="assets/profile/contributions-light.svg" width="100%" alt="My GitHub contributions over the last year. Busy weeks form taller hills, and a small pixel version of me walks across them.">
+</picture>
+<br><sub>That's me up there. The busier the week, the higher I have to climb.</sub>
 </p>
 
-<div>&nbsp;</div>
+### The path so far
 
-<!-- Social Links -->
-<div align="center">
-  <a href="https://www.youtube.com/@justshashank2003">
-    <img src="https://img.shields.io/badge/-Youtube-c4302b?style=flat-square&logo=youtube&logoColor=white" />
-  </a>&emsp;
-
-  <a href="https://linkedin.com/in/shashankkamble97">
-    <img src="https://img.shields.io/badge/-Linkedin-blue?style=flat-square&logo=linkedin&logoColor=white" />
-  </a>&emsp;
-
-  <a href="https://shashank-kamble.vercel.app">
-    <img src="https://img.shields.io/badge/-Portfolio-07c160?style=flat-square&logo=about-dot-me&logoColor=white" />
-  </a>&emsp;
-
-  <a href="https://instagram.com/shashaaannk/">
-    <img src="https://img.shields.io/badge/-Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" />
-  </a>&emsp;
-
-  <a href="mailto:shashankvsdb@gmail.com">
-    <img src="https://img.shields.io/badge/-gmail-c14438?style=flat-square&logo=gmail&logoColor=white" />
-  </a>
-</div>
-
-<!-- Snake -->
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Shashankdotio/Shashankdotio/output/github-contribution-grid-snake-dark.svg" width="750" />
+<p>
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/profile/journey-narrow-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/profile/journey-narrow-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile/journey-dark.svg">
+  <img src="assets/profile/journey-light.svg" width="100%" alt="2023: All India Radio, research and programming intern. 2025: St. Francis Institute of Technology, Mumbai, B.E. Computer Engineering with Honors in Cyber Security. 2026: Rutgers Business School, M.S. Information Technology and Analytics, AI Concentration. 2026: Moxie Salon and Beauty Bar, supply chain and workforce analytics. 2026: Rutgers Department of Statistics, research assistant.">
+</picture>
 </p>
 
-<div style="margin: 12px 0;"></div>
+### Selected projects
 
-<img width="200%" src="https://github.com/Shashankdotio/Shashankdotio/blob/main/assets/line.gif" />
+<table>
+  <tr>
+    <td valign="top"><img src="assets/profile/project-two-answers.svg" width="48" height="48" alt=""><br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td>
+    <td width="100%">
+      <b>TwoAnswers</b><br>
+      Checks whether a SQL query's result follows the business rule you meant.<br>
+      <sub>Python, DuckDB, Next.js</sub><br>
+      <a href="https://github.com/Shashankdotio/two-answers">Code</a> · <a href="https://two-answers.vercel.app">Live demo</a>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top"><img src="assets/profile/project-package-radar.svg" width="48" height="48" alt=""><br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td>
+    <td width="100%">
+      <b>Package Health Radar</b><br>
+      Spots Python packages that are losing maintenance, with evidence for each signal.<br>
+      <sub>Python, FastAPI, React, SQLite</sub><br>
+      I'm a contributor · <a href="https://github.com/ssaumz/package-health-radar">Code, in ssaumz's repo</a>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top"><img src="assets/profile/project-bird.svg" width="48" height="48" alt=""><br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td>
+    <td width="100%">
+      <b>Bird Field Metabolic Rate</b><br>
+      Ongoing research with the Rutgers Department of Statistics. No public repository.
+    </td>
+  </tr>
+</table>
 
-<!-- Tech Stack Icons -->
-<p align="center"> 
-  <a href="https://developer.android.com"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" width="35"/></a>
-  <a href="https://www.blender.org/"><img src="https://download.blender.org/branding/community/blender_community_badge_white.svg" width="35"/></a>
-  <a href="https://www.cprogramming.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" width="35"/></a>
-  <a href="https://www.w3schools.com/cpp/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" width="35"/></a>
-  <a href="https://www.figma.com/"><img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" width="35"/></a>
-  <a href="https://firebase.google.com/"><img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" width="35"/></a>
-  <a href="https://flutter.dev"><img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" width="35"/></a>
-  <a href="https://www.java.com"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="35"/></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="35"/></a>
-  <a href="https://www.linux.org/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" width="35"/></a>
-  <a href="https://www.mysql.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" width="35"/></a>
-  <a href="https://www.docker.com/"><img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Docker.svg" width="35"/></a>
-  <a href="https://www.postgresql.org/"><img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/PostgreSQL-Light.svg" width="35"/></a>
-  <a href="https://www.postman.com/"><img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Postman.svg" width="35"/></a>
-  <a href="https://www.swift.org/"><img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Swift.svg" width="35"/></a>
-</p>
+### What I work with
 
-<!-- GIF icons row -->
-<p align="center"> 
-  <img height="75" src="https://cdn.jsdelivr.net/gh/sun0225SUN/sun0225SUN/assets/images/html.webp">
-  <img height="75" src="https://cdn.jsdelivr.net/gh/sun0225SUN/sun0225SUN/assets/images/cssgif.webp">
-  <img height="75" src="https://cdn.jsdelivr.net/gh/sun0225SUN/sun0225SUN/assets/images/vscode.webp">
-  <img height="75" src="https://cdn.jsdelivr.net/gh/sun0225SUN/sun0225SUN/assets/images/react.webp">
-  <img height="75" src="https://cdn.jsdelivr.net/gh/sun0225SUN/sun0225SUN/assets/images/python.webp">
-  <img height="75" src="https://cdn.jsdelivr.net/gh/sun0225SUN/sun0225SUN/assets/images/js.webp">
-  <img height="75" src="https://cdn.jsdelivr.net/gh/sun0225SUN/sun0225SUN/assets/images/github.webp">
-</p>
+<b>Languages:</b> Python, JavaScript, SQL, Java, R, C<br>
+<b>AI and ML:</b> Scikit-learn, Hugging Face, LangGraph, RAG, FAISS<br>
+<b>Backend:</b> FastAPI, Flask, Node.js, REST APIs<br>
+<b>Data:</b> Pandas, NumPy, PostgreSQL, MySQL<br>
+<b>Tools and cloud:</b> Docker, Git, GitHub, AWS<br>
+<b>Visualization:</b> Tableau, Power BI
+
+### Say hi
+
+<a href="https://linkedin.com/in/shashankkamble97"><img src="assets/profile/link-linkedin.svg" height="40" alt="LinkedIn"></a>
+<a href="https://shashank-kamble.vercel.app"><img src="assets/profile/link-portfolio.svg" height="40" alt="Portfolio"></a>
+<a href="https://github.com/Shashankdotio"><img src="assets/profile/link-github.svg" height="40" alt="GitHub"></a>
+
+If something I built saves you an afternoon, it did its job.
